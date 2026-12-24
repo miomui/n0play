@@ -77,8 +77,6 @@ rustc --edition 2021 --target x86_64-pc-windows-gnu `
 ### Project Layout
 
 ```text
-n0play.exe          Standalone Windows binary
-n0play.cfg          Saved folders and active folder (auto-created)
 src/
   main.rs           HTTP server, cover/ALAC handlers, Win32 tray
   index.html        Embedded single-page player UI
